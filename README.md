@@ -10,7 +10,7 @@ I built two kinds of model and compared them: a **WoE scorecard** (the tradition
 |---|---|---|---|---|
 | Logistic regression (baseline) | 0.861 | 0.723 | 0.569 | 0.383 |
 | WoE scorecard | 0.858 | 0.716 | 0.565 | 0.377 |
-| XGBoost | 0.870 | 0.739 | 0.584 | 0.406 |
+| XGBoost | 0.870 | 0.740 | 0.585 | 0.408 |
 
 About 6.7% of borrowers default, so accuracy would be a useless measure (always saying "will repay" is 93% accurate). I judge the models on ranking quality (AUC, Gini, KS) and on PR-AUC, which focuses on the rare defaulters.
 
