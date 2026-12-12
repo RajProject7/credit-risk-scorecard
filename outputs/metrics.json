@@ -1,0 +1,112 @@
+{
+  "rows": 149999,
+  "dropped_age_under_18": 1,
+  "train_rows": 119999,
+  "test_rows": 30000,
+  "default_rate": 0.0668,
+  "late_code_rows": 269,
+  "income_missing_pct": 19.8,
+  "information_value": {
+    "total_late": 1.2877,
+    "utilisation": 1.0909,
+    "late_90_plus": 0.8404,
+    "late_30_59": 0.6949,
+    "late_60_89": 0.5583,
+    "age": 0.2478,
+    "monthly_income": 0.0698,
+    "open_lines": 0.0696,
+    "real_estate_loans": 0.0637,
+    "debt_ratio": 0.053,
+    "dependents": 0.0348
+  },
+  "scorecard_features": [
+    "utilisation",
+    "late_90_plus",
+    "late_30_59",
+    "late_60_89",
+    "age",
+    "monthly_income",
+    "open_lines",
+    "real_estate_loans",
+    "debt_ratio",
+    "dependents"
+  ],
+  "scorecard_coefficients": {
+    "utilisation": 0.625,
+    "late_90_plus": 0.531,
+    "late_30_59": 0.549,
+    "late_60_89": 0.415,
+    "age": 0.419,
+    "monthly_income": 0.178,
+    "open_lines": 0.056,
+    "real_estate_loans": 0.585,
+    "debt_ratio": 0.754,
+    "dependents": 0.245
+  },
+  "xgboost_best_trees": 466,
+  "metrics_test": {
+    "logistic_regression": {
+      "roc_auc": 0.8614,
+      "gini": 0.7227,
+      "ks": 0.5692,
+      "pr_auc": 0.3832,
+      "brier": 0.0499
+    },
+    "woe_scorecard": {
+      "roc_auc": 0.8581,
+      "gini": 0.7163,
+      "ks": 0.565,
+      "pr_auc": 0.3768,
+      "brier": 0.0506
+    },
+    "xgboost": {
+      "roc_auc": 0.8697,
+      "gini": 0.7395,
+      "ks": 0.5853,
+      "pr_auc": 0.4078,
+      "brier": 0.0485
+    }
+  },
+  "score_range_test": [
+    399,
+    635
+  ],
+  "approval_tradeoff": [
+    {
+      "approve_top_pct": 50,
+      "score_cutoff": 591,
+      "bad_rate_in_approved": 0.0099,
+      "defaults_avoided_pct": 0.9257
+    },
+    {
+      "approve_top_pct": 60,
+      "score_cutoff": 582,
+      "bad_rate_in_approved": 0.0132,
+      "defaults_avoided_pct": 0.8813
+    },
+    {
+      "approve_top_pct": 70,
+      "score_cutoff": 571,
+      "bad_rate_in_approved": 0.017,
+      "defaults_avoided_pct": 0.8214
+    },
+    {
+      "approve_top_pct": 80,
+      "score_cutoff": 557,
+      "bad_rate_in_approved": 0.0237,
+      "defaults_avoided_pct": 0.7167
+    },
+    {
+      "approve_top_pct": 90,
+      "score_cutoff": 539,
+      "bad_rate_in_approved": 0.0346,
+      "defaults_avoided_pct": 0.5342
+    },
+    {
+      "approve_top_pct": 100,
+      "score_cutoff": 399,
+      "bad_rate_in_approved": 0.0668,
+      "defaults_avoided_pct": 0.0
+    }
+  ]
+}
